@@ -1,0 +1,56 @@
+{
+	"name": "tictactrip-text-justifier-api",
+	"version": "1.0.0",
+	"private": true,
+	"description": "API REST en Node.js / TypeScript qui justifie un texte passé en paramètre, avec authentification par token et limitation quotidienne de mots.",
+	"main": "dist/server.js",
+	"scripts": {
+		"start": "node .",
+		"dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+		"build": "tsc"
+	},
+	"author": {
+		"name": "Noowz",
+		"email": "danieeel.dev@gmail.com",
+		"url": "https://github.com/noowz"
+	},
+	"contributors": [],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/noowz/tictactrip-text-justifier-api"
+	},
+	"bugs": {
+		"url": "https://github.com/noowz/tictactrip-text-justifier-api/issues"
+	},
+	"homepage": "https://github.com/noowz/tictactrip-text-justifier-api#readme",
+	"keywords": [
+		"tictactrip",
+		"backend",
+		"back",
+		"api",
+		"server"
+	],
+	"funding": [
+		{
+			"type": "github",
+			"url": "https://github.com/sponsors/noowz"
+		}
+	],
+	"dependencies": {
+		"@fastify/cors": "^11.1.0",
+		"@fastify/error": "^4.2.0",
+		"@fastify/redis": "^7.1.0",
+		"dotenv": "^17.2.3",
+		"fastify": "^5.6.1",
+		"fastify-plugin": "^5.1.0",
+		"fastify-type-provider-zod": "^6.0.0",
+		"zod": "^4.1.12"
+	},
+	"devDependencies": {
+		"@types/node": "^24.9.1",
+		"ts-node": "^10.9.2",
+		"ts-node-dev": "^2.0.0",
+		"typescript": "^5.9.3"
+	}
+}
